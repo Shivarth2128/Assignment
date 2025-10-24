@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Successfully Login]]>
+    </line>
+    <line>
+      <![CDATA[Home page is successfully Displayed]]>
+    </line>
+    <line>
+      <![CDATA[Products are successfully added to Cart]]>
+    </line>
+    <line>
+      <![CDATA[Successfully Created Order Summary]]>
+    </line>
+    <line>
+      <![CDATA[Thank you for your order!]]>
+    </line>
+    <line>
+      <![CDATA[Successfully Logout]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-10-24T15:32:24 IST" name="Default suite" finished-at="2025-10-24T15:32:49 IST" duration-ms="24751">
+    <groups>
+    </groups>
+    <test started-at="2025-10-24T15:32:24 IST" name="Default test" finished-at="2025-10-24T15:32:49 IST" duration-ms="24751">
+      <class name="testscript.sauceDemo.TestScript01">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:testscript.sauceDemo.TestScript01@71454b9d]" started-at="2025-10-24T15:32:24 IST" name="openBrowser" finished-at="2025-10-24T15:32:27 IST" duration-ms="3038" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:testscript.sauceDemo.TestScript01@71454b9d]" started-at="2025-10-24T15:32:27 IST" name="login" finished-at="2025-10-24T15:32:47 IST" duration-ms="19433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="e2eScenario()[pri:0, instance:testscript.sauceDemo.TestScript01@71454b9d]" started-at="2025-10-24T15:32:47 IST" name="e2eScenario" finished-at="2025-10-24T15:32:48 IST" duration-ms="1430" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Successfully Login]]>
+            </line>
+            <line>
+              <![CDATA[Home page is successfully Displayed]]>
+            </line>
+            <line>
+              <![CDATA[Products are successfully added to Cart]]>
+            </line>
+            <line>
+              <![CDATA[Successfully Created Order Summary]]>
+            </line>
+            <line>
+              <![CDATA[Thank you for your order!]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- e2eScenario -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:testscript.sauceDemo.TestScript01@71454b9d]" started-at="2025-10-24T15:32:48 IST" name="logout" finished-at="2025-10-24T15:32:49 IST" duration-ms="364" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Successfully Logout]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testscript.sauceDemo.TestScript01@71454b9d]" started-at="2025-10-24T15:32:49 IST" name="closeBrowser" finished-at="2025-10-24T15:32:49 IST" duration-ms="426" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testscript.sauceDemo.TestScript01 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
